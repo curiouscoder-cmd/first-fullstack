@@ -3,3 +3,11 @@ node_modules
 .env
 
 /generated/prisma
+
+# Frontend ignores
+frontend/.next
+frontend/node_modules
+frontend/.env
+
+# macOS
+.DS_Store
